@@ -50,3 +50,29 @@ Fortalecer mis competencias tecnológicas mediante el desarrollo de proyectos, l
   <br>
   ¡Siempre aprendiendo y construyendo nuevas soluciones! 🚀
 </p>
+
+## 🛠️ Tecnologías y herramientas
+
+### 💻 Lenguajes de programación
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,php,js" />
+</p>
+
+### 🌐 Desarrollo web
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### 📱 Aplicaciones y bases de datos
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,mysql" />
+</p>
+
+### 🔧 Control de versiones
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
