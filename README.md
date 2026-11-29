@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**robertras8411-netizen/robertras8411-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hola, soy Roberto Quespaz 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Desarrollo de Software | Programación | Ciberseguridad
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 Sobre mí
+
+Soy estudiante y profesional en formación en el área de Desarrollo de Software y Programación, con interés en crear soluciones tecnológicas que respondan a necesidades reales.
+
+Me considero una persona analítica, investigadora y orientada al aprendizaje continuo. Me interesa el desarrollo de aplicaciones, la tecnología y la seguridad informática.
+
+- 📍 Quito, Ecuador.
+- 🎓 Formación en Desarrollo de Software y Programación.
+- 🔐 Interés en Ciberseguridad.
+- 💻 Desarrollo de proyectos y aplicaciones.
+- 🚀 Aprendizaje continuo de nuevas tecnologías.
+
+### 🛠️ Tecnologías y herramientas
+
+- **Lenguajes:** Python, PHP, JavaScript.
+- **Desarrollo web:** HTML5, CSS3.
+- **Bases de datos:** MySQL, MariaDB.
+- **Frameworks y herramientas:** Flutter, Git, GitHub, VS Code.
+- **Otros:** Machine Learning y fundamentos de ciberseguridad.
+
+### 📂 Áreas de interés
+
+- Desarrollo de aplicaciones web y móviles.
+- Programación y automatización.
+- Administración de bases de datos.
+- Seguridad informática.
+- Inteligencia artificial y Machine Learning.
+
+### 🎯 Objetivo profesional
+
+Fortalecer mis competencias tecnológicas mediante el desarrollo de proyectos, la colaboración y la aplicación de buenas prácticas de programación.
+
+### 🤝 Conectemos
+
+- GitHub: https://github.com/robertras8411-netizen
+
+---
+
+<p align="center">
+  Gracias por visitar mi perfil.
+  <br>
+  ¡Siempre aprendiendo y construyendo nuevas soluciones! 🚀
+</p>
